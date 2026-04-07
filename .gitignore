@@ -1,0 +1,137 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.venv/
+wav2lip_venv/
+sadtalker_venv/
+
+# Node / Next
+node_modules/
+.next/
+dist/
+build/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated storage
+backend/storage/
+storage/
+
+# Media outputs
+*.mp3
+*.wav
+*.m4a
+*.webm
+*.mp4
+*.mov
+*.avi
+*.png
+*.jpg
+*.jpeg
+
+# ML / model weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.dat
+*.tar
+*.zip
+
+# Third-party local tools and weights
+SadTalker/checkpoints/
+SadTalker/results/
+Wav2Lip/checkpoints/
+Wav2Lip/results/
+
+# Optional: ignore full local tool clones if not needed in repo
+# SadTalker/
+# Wav2Lip/
+
+# --- local tools / cloned repos ---
+SadTalker/
+Wav2Lip/
+
+# --- secrets ---
+backend/firebase_credentials.json
+backend/.env
+frontend/.env.local
+.env
+.env.*
+
+# --- generated files ---
+backend/storage/
+storage/
+*.mp3
+*.wav
+*.m4a
+*.webm
+*.mp4
+*.mov
+*.avi
+*.jpg
+*.jpeg
+*.png
+
+# --- model weights ---
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.dat
+*.tar
+*.zip
+
+# --- temp / debug files ---
+test_*.py
+tmp_replace_*.ps1
+
+SadTalker/
+Wav2Lip/
+
+backend/firebase_credentials.json
+backend/.env
+frontend/.env.local
+.env
+.env.*
+
+backend/storage/
+storage/
+
+*.mp3
+*.wav
+*.m4a
+*.webm
+*.mp4
+*.mov
+*.avi
+*.jpg
+*.jpeg
+*.png
+
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.dat
+*.tar
+*.zip
+
+test_*.py
+backend/test_*.py
+tmp_replace_*.ps1
